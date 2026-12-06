@@ -1,4 +1,2 @@
-# UCS751 Assignments
-
-This repository contains assignment work for UCS751.
-
+# Pranav Chaudhary 
+# 102303320 
